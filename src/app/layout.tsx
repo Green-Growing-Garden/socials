@@ -1,6 +1,13 @@
 import type { Metadata } from "next";
 import "@/styles/globals.css";
+import { Inter } from "next/font/google";
 import type React from "react";
+import { cn } from "@/lib/utils";
+
+const inter = Inter({
+	subsets: ["latin"],
+	variable: "--font-inter",
+});
 
 export const metadata: Metadata = {
 	title: "Green Growing Garden - Socials",
@@ -14,7 +21,7 @@ export default function AppLayout({
 	children: React.ReactNode;
 }>) {
 	return (
-		<html lang="en">
+		<html lang="en" className={cn(inter.variable, inter.className)}>
 			<body>{children}</body>
 		</html>
 	);
