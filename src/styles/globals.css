@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* :root {} */
+
+/* @theme inline {} */
+
+@media (prefers-color-scheme: dark) {
+	/* :root {} */
+}
+
+@layer base {
+	body {
+		@apply w-screen h-dvh min-h-dvh
+        antialiased;
+	}
+}
