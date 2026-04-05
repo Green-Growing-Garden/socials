@@ -1,10 +1,16 @@
 import Image from "next/image";
+import { Slot } from "radix-ui";
 import type React from "react";
 import { cn } from "@/lib/utils";
 
-function Profile({ className, ...props }: React.ComponentProps<"div">) {
+function Profile({
+	asChild,
+	className,
+	...props
+}: React.ComponentProps<"div"> & { asChild?: boolean }) {
+	const Comp = asChild ? Slot.Root : "div";
 	return (
-		<div
+		<Comp
 			data-slot={"profile"}
 			className={cn("flex flex-col items-center", className)}
 			{...props}
