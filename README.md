@@ -47,7 +47,8 @@ Create the environment file `.env` and fill in your values:
 
 ```env
 RESEND_API_KEY=re_...
-CONTACT_EMAIL=contact@greengrowinggarden.com
+RESEND_CONTACT_FROM="Green Growing Garden - Socials <socials@greengrowinggarden.com>"
+RESEND_CONTACT_TO="contact@greengrowinggarden.com"
 ```
 
 Then start the dev server:
@@ -80,10 +81,11 @@ The app runs as a Docker container. A `Dockerfile` is included in the repository
 
 ```bash
 docker build -t socials .
- 
+
 docker run -p 3000:3000 \
   -e RESEND_API_KEY=re_... \
-  -e CONTACT_EMAIL=contact@greengrowinggarden.com \
+  -e RESEND_CONTACT_FROM="Green Growing Garden - Socials <socials@greengrowinggarden.com>" \
+  -e RESEND_CONTACT_TO="contact@greengrowinggarden.com" \
   socials
 ```
 
