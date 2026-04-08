@@ -81,3 +81,25 @@
 		bg-background text-foreground antialiased;
 	}
 }
+
+@utility fadein {
+	@apply animate-in fade-in-0 fill-mode-backwards ease-in;
+}
+
+@utility zoomin {
+	@apply animate-in zoom-in-0 fill-mode-backwards ease-out;
+}
+
+@utility presence {
+	@apply overflow-hidden transition-all;
+}
+@utility presence-in {
+	@apply max-h-screen opacity-100 ease-in;
+}
+
+@utility presence-out {
+	@apply max-h-0 opacity-0 ease-out;
+}
+
+@custom-variant presence-in (&.presence-in);
+@custom-variant presence-out (&.presence-out);
