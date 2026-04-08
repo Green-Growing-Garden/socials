@@ -81,7 +81,24 @@ export default function AppLayout({
 					})}
 				</script>
 			</head>
-			<body>{children}</body>
+			<body>
+				{children}
+				<div
+					className={
+						"absolute inset-0 bg-linear-to-br from-primary/10 via-background to-secondary/10"
+					}
+				/>
+				<div
+					className={
+						"absolute aspect-square size-[30vw] top-[10%] left-[15%] bg-primary/10 rounded-full blur-[100px]"
+					}
+				/>
+				<div
+					className={
+						"absolute aspect-square size-[25vw] bottom-[20%] right-[15%] bg-secondary/10 rounded-full blur-[100px]"
+					}
+				/>
+			</body>
 		</html>
 	);
 }

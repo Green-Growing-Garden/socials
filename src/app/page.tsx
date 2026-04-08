@@ -72,7 +72,7 @@ export default function App() {
 	return (
 		<main
 			className={
-				"w-full max-w-xl min-h-dvh mx-auto px-6 py-12 relative flex flex-col"
+				"w-full max-w-xl min-h-dvh mx-auto px-6 py-12 relative z-10 flex flex-col"
 			}
 		>
 			<Profile
