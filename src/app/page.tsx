@@ -11,6 +11,7 @@ import {
 	CollapsibleContent,
 	CollapsibleTrigger,
 } from "@/components/ui/collapsible";
+import { Copyright } from "@/components/ui/copyright";
 import {
 	Profile,
 	ProfileAvatar,
@@ -145,6 +146,9 @@ export default function App() {
 					return null;
 				})}
 			</section>
+			<footer className={"mt-12 text-center"}>
+				<Copyright copyrightHolder={"Green Growing Garden"} />
+			</footer>
 		</main>
 	);
 }

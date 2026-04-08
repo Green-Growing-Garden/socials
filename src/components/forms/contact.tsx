@@ -232,7 +232,8 @@ function ContactFormCardContent() {
 								type={"submit"}
 								form={"contact-form"}
 							>
-								Send Message <SendIcon />
+								Send Message
+								<SendIcon className={"text-primary-foreground size-4"} />
 							</Button>
 						</Field>
 					</CardFooter>
