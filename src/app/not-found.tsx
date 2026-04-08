@@ -32,6 +32,7 @@ export default function NotFoundPage() {
 			</p>
 			<Button
 				className={"fadein slide-in-from-bottom-5 duration-700 delay-[600ms]"}
+				variant={"primary"}
 				size={"lg"}
 				asChild
 			>

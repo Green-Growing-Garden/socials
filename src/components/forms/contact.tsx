@@ -229,6 +229,7 @@ function ContactFormCardContent() {
 						<Field orientation={"horizontal"}>
 							<Button
 								className={"ml-auto"}
+								variant={"primary"}
 								type={"submit"}
 								form={"contact-form"}
 							>
